@@ -1,6 +1,6 @@
 public class recursion {
     //DISPLAY RECURSION
-    /*static void display(int n){
+    static void display(int n){
         if(n==0){
             return;
         }
@@ -56,7 +56,7 @@ public class recursion {
         System.out.println("Enter a number: ");
         int n= sc.nextInt();
         System.out.println("Sum of "+n+" : "+sumOfDigits(n));
-    }   */
+    }   
 
    static int calculateArea(int l,int b){
         return l*b;
